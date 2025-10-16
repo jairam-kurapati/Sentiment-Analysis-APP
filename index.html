@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Sentiment Analysis System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>ML Sentiment Analysis</h2>
+            </div>
+            <div class="nav-links">
+                <button class="nav-link active" onclick="showSection('home')">Home</button>
+                <button class="nav-link" onclick="showSection('analyze')">Analyze</button>
+                <button class="nav-link" onclick="showSection('models')">Models</button>
+                <button class="nav-link" onclick="showSection('dataset')">Dataset</button>
+                <button class="nav-link" onclick="showSection('technical')">Technical</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <div class="container">
+                    <h1>Machine Learning Sentiment Analysis System</h1>
+                    <p class="hero-subtitle">Advanced sentiment analysis using TF-IDF features and machine learning models</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">250</span>
+                            <span class="stat-label">Training Samples</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Accuracy</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">ML Models</span>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary btn--lg" onclick="showSection('analyze')">Try Sentiment Analysis</button>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>Advanced ML Models</h3>
+                        <p>Trained on multiple algorithms including Logistic Regression, Naive Bayes, and Support Vector Machines</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>TF-IDF Features</h3>
+                        <p>Sophisticated feature extraction using Term Frequency-Inverse Document Frequency with n-grams</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Real-time Analysis</h3>
+                        <p>Instant sentiment classification with confidence scores and probability breakdowns</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyze Section -->
+        <section id="analyze" class="section">
+            <div class="container">
+                <h2>Sentiment Analysis Tool</h2>
+                <p class="section-subtitle">Enter a movie or product review to analyze its sentiment</p>
+                
+                <div class="analysis-container">
+                    <div class="input-section">
+                        <div class="form-group">
+                            <label for="reviewText" class="form-label">Review Text</label>
+                            <textarea id="reviewText" class="form-control" rows="6" placeholder="Enter your movie or product review here...\n\nExample: This movie was absolutely fantastic! Great acting and an incredible storyline that kept me engaged throughout."></textarea>
+                            <div class="text-info">
+                                <span id="charCount">0</span> characters
+                            </div>
+                        </div>
+                        <button id="analyzeBtn" class="btn btn--primary btn--full-width" onclick="analyzeSentiment()">
+                            <span class="btn-text">Analyze Sentiment</span>
+                            <span class="btn-loading hidden">Analyzing...</span>
+                        </button>
+                    </div>
+                    
+                    <div id="results" class="results-section hidden">
+                        <h3>Analysis Results</h3>
+                        
+                        <div class="result-card">
+                            <div class="result-header">
+                                <h4>Predicted Sentiment</h4>
+                                <span id="sentimentBadge" class="sentiment-badge"></span>
+                            </div>
+                            
+                            <div class="confidence-section">
+                                <div class="confidence-header">
+                                    <span>Confidence Score</span>
+                                    <span id="confidenceValue"></span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div id="confidenceBar" class="progress-fill"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="probability-breakdown">
+                                <h5>Probability Breakdown</h5>
+                                <div class="prob-item">
+                                    <span>Positive:</span>
+                                    <div class="prob-bar">
+                                        <div id="positiveBar" class="prob-fill positive"></div>
+                                    </div>
+                                    <span id="positiveProb"></span>
+                                </div>
+                                <div class="prob-item">
+                                    <span>Negative:</span>
+                                    <div class="prob-bar">
+                                        <div id="negativeBar" class="prob-fill negative"></div>
+                                    </div>
+                                    <span id="negativeProb"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="processed-text">
+                                <h5>Processed Text Preview</h5>
+                                <p id="processedPreview"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Models Section -->
+        <section id="models" class="section">
+            <div class="container">
+                <h2>Model Information</h2>
+                <p class="section-subtitle">Performance comparison of different machine learning models</p>
+                
+                <div class="models-grid">
+                    <div class="model-card best">
+                        <div class="model-header">
+                            <h3>Logistic Regression</h3>
+                            <span class="best-badge">Best Model</span>
+                        </div>
+                        <p>Linear classification model with excellent performance</p>
+                        <div class="model-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Accuracy</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Precision</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Recall</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">F1-Score</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-header">
+                            <h3>Naive Bayes</h3>
+                        </div>
+                        <p>Probabilistic classifier based on Bayes theorem</p>
+                        <div class="model-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Accuracy</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Precision</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Recall</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">F1-Score</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-header">
+                            <h3>SVM Linear</h3>
+                        </div>
+                        <p>Support Vector Machine with linear kernel</p>
+                        <div class="model-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Accuracy</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Precision</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Recall</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">F1-Score</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-header">
+                            <h3>SVM RBF</h3>
+                        </div>
+                        <p>Support Vector Machine with RBF kernel</p>
+                        <div class="model-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Accuracy</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Precision</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Recall</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">F1-Score</span>
+                                <span class="metric-value">100%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-methods">
+                    <h3>Feature Extraction Methods</h3>
+                    <div class="methods-comparison">
+                        <div class="method-card selected">
+                            <h4>TF-IDF Vectorization</h4>
+                            <p>Term Frequency-Inverse Document Frequency with n-grams (1,2)</p>
+                            <div class="method-stats">
+                                <span><strong>Features Created:</strong> 352</span>
+                                <span class="selected-badge">Selected Method</span>
+                            </div>
+                        </div>
+                        <div class="method-card">
+                            <h4>Count Vectorization</h4>
+                            <p>Bag of Words with n-grams (1,2)</p>
+                            <div class="method-stats">
+                                <span><strong>Features Created:</strong> 352</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dataset Section -->
+        <section id="dataset" class="section">
+            <div class="container">
+                <h2>Dataset Information</h2>
+                <p class="section-subtitle">Statistics and insights about our training dataset</p>
+                
+                <div class="dataset-stats">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📊</div>
+                            <div class="stat-content">
+                                <h3>250</h3>
+                                <p>Total Reviews</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">👍</div>
+                            <div class="stat-content">
+                                <h3>125</h3>
+                                <p>Positive Reviews</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">👎</div>
+                            <div class="stat-content">
+                                <h3>125</h3>
+                                <p>Negative Reviews</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-content">
+                                <h3>352</h3>
+                                <p>Features Created</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chart-container">
+                    <h3>Dataset Distribution</h3>
+                    <canvas id="distributionChart" width="400" height="200"></canvas>
+                </div>
+                
+                <div class="preprocessing-steps">
+                    <h3>Data Preprocessing Pipeline</h3>
+                    <div class="steps-list">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Convert text to lowercase</h4>
+                                <p>Normalize text case for consistent processing</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Remove HTML tags and URLs</h4>
+                                <p>Clean web-scraped content and remove irrelevant links</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Remove punctuation and numbers</h4>
+                                <p>Focus on meaningful words by removing symbols</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Tokenization (split into words)</h4>
+                                <p>Break text into individual word tokens</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Remove stopwords (a, the, is, etc.)</h4>
+                                <p>Filter out common words that don't carry sentiment</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">6</div>
+                            <div class="step-content">
+                                <h4>Remove short words (&lt; 3 characters)</h4>
+                                <p>Focus on meaningful words with sufficient length</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sample-reviews">
+                    <h3>Sample Reviews</h3>
+                    <div class="reviews-grid">
+                        <div class="review-samples positive">
+                            <h4>Positive Examples</h4>
+                            <div class="review-sample">
+                                <p>"This movie is absolutely fantastic! Great acting and storyline."</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"Outstanding performance by the lead actors. Highly recommend!"</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"Excellent film with beautiful cinematography and wonderful characters."</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"Amazing movie with incredible special effects and compelling plot."</p>
+                            </div>
+                        </div>
+                        
+                        <div class="review-samples negative">
+                            <h4>Negative Examples</h4>
+                            <div class="review-sample">
+                                <p>"This movie was terrible. Poor acting and boring storyline."</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"Horrible film with awful direction and weak character development."</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"The movie was disappointing and quite boring throughout."</p>
+                            </div>
+                            <div class="review-sample">
+                                <p>"Terrible movie with bad performances and poor script writing."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Section -->
+        <section id="technical" class="section">
+            <div class="container">
+                <h2>Technical Details</h2>
+                <p class="section-subtitle">In-depth analysis of evaluation metrics and model features</p>
+                
+                <div class="metrics-explanation">
+                    <h3>Evaluation Metrics</h3>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h4>Accuracy</h4>
+                                <span class="metric-score">100%</span>
+                            </div>
+                            <p>Proportion of correct predictions out of total predictions</p>
+                            <div class="formula">Accuracy = (TP + TN) / (TP + TN + FP + FN)</div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h4>Precision</h4>
+                                <span class="metric-score">100%</span>
+                            </div>
+                            <p>Proportion of positive predictions that were actually correct</p>
+                            <div class="formula">Precision = TP / (TP + FP)</div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h4>Recall</h4>
+                                <span class="metric-score">100%</span>
+                            </div>
+                            <p>Proportion of actual positive cases correctly identified</p>
+                            <div class="formula">Recall = TP / (TP + FN)</div>
+                        </div>
+                        
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h4>F1-Score</h4>
+                                <span class="metric-score">100%</span>
+                            </div>
+                            <p>Harmonic mean of precision and recall</p>
+                            <div class="formula">F1 = 2 × (Precision × Recall) / (Precision + Recall)</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="important-features">
+                    <h3>Top Important Features</h3>
+                    <div class="features-comparison">
+                        <div class="feature-list positive">
+                            <h4>Positive Indicators</h4>
+                            <div class="feature-tags">
+                                <span class="feature-tag">excellent</span>
+                                <span class="feature-tag">great</span>
+                                <span class="feature-tag">fantastic</span>
+                                <span class="feature-tag">amazing</span>
+                                <span class="feature-tag">brilliant</span>
+                                <span class="feature-tag">outstanding</span>
+                                <span class="feature-tag">wonderful</span>
+                                <span class="feature-tag">superb</span>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-list negative">
+                            <h4>Negative Indicators</h4>
+                            <div class="feature-tags">
+                                <span class="feature-tag">terrible</span>
+                                <span class="feature-tag">poor</span>
+                                <span class="feature-tag">boring</span>
+                                <span class="feature-tag">awful</span>
+                                <span class="feature-tag">bad</span>
+                                <span class="feature-tag">horrible</span>
+                                <span class="feature-tag">disappointing</span>
+                                <span class="feature-tag">waste</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="model-architecture">
+                    <h3>Model Architecture &amp; Parameters</h3>
+                    <div class="architecture-details">
+                        <div class="detail-card">
+                            <h4>Logistic Regression (Best Model)</h4>
+                            <ul>
+                                <li><strong>Solver:</strong> liblinear</li>
+                                <li><strong>Regularization:</strong> L2</li>
+                                <li><strong>Max Iterations:</strong> 1000</li>
+                                <li><strong>Random State:</strong> 42</li>
+                                <li><strong>Feature Count:</strong> 352</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="detail-card">
+                            <h4>TF-IDF Vectorizer</h4>
+                            <ul>
+                                <li><strong>N-gram Range:</strong> (1, 2)</li>
+                                <li><strong>Max Features:</strong> 5000</li>
+                                <li><strong>Stop Words:</strong> English</li>
+                                <li><strong>Lowercase:</strong> True</li>
+                                <li><strong>Min DF:</strong> 1</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

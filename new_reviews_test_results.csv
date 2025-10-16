@@ -1,0 +1,11 @@
+review,prediction,confidence,negative_prob,positive_prob
+This movie is absolutely incredible! Best film I've seen all year!,Positive,0.6189389715928606,0.3810610284071394,0.6189389715928606
+Terrible movie with awful acting and boring plot. Complete waste of time.,Negative,0.8706543170290246,0.8706543170290246,0.12934568297097537
+"The film was okay, nothing special but watchable.",Negative,0.6050757942267653,0.6050757942267653,0.39492420577323467
+Outstanding cinematography and brilliant performances throughout the movie.,Positive,0.7980710752491076,0.2019289247508924,0.7980710752491076
+I hated this film. Poor direction and terrible script writing.,Negative,0.8023340898933147,0.8023340898933147,0.19766591010668536
+Pretty good movie with some great scenes and decent acting.,Positive,0.7784490451990934,0.22155095480090659,0.7784490451990934
+This is the worst movie ever made. Completely horrible in every way.,Negative,0.6106105824563303,0.6106105824563303,0.38938941754366974
+Loved the movie! Excellent storyline and wonderful character development.,Positive,0.7709146564794045,0.2290853435205955,0.7709146564794045
+The movie was disappointing. Expected much better from this director.,Negative,0.6210908458848585,0.6210908458848585,0.37890915411514153
+Fantastic film with amazing special effects and great entertainment value.,Positive,0.7817720888518447,0.21822791114815532,0.7817720888518447

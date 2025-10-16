@@ -1,0 +1,33 @@
+{
+  "Dataset_Info": {
+    "Total_Reviews": 250,
+    "Positive_Reviews": 125,
+    "Negative_Reviews": 125,
+    "Training_Size": 200,
+    "Test_Size": 50
+  },
+  "Feature_Extraction": {
+    "TF_IDF_Features": 352,
+    "Count_Features": 352,
+    "Ngram_Range": "(1, 2)",
+    "Max_Features": 1000,
+    "Min_DF": 1,
+    "Max_DF": 0.8
+  },
+  "Best_Model": {
+    "Algorithm": "Logistic Regression",
+    "Feature_Method": "TF-IDF",
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1_Score": 1.0
+  },
+  "Preprocessing_Steps": [
+    "Convert to lowercase",
+    "Remove HTML tags and URLs",
+    "Remove punctuation and numbers",
+    "Tokenization",
+    "Remove stopwords",
+    "Remove short words (length < 3)"
+  ]
+}

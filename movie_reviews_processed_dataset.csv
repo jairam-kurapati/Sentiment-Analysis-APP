@@ -1,0 +1,251 @@
+review,processed_review,sentiment,sentiment_label
+This movie is absolutely fantastic! The acting is superb and the plot is engaging.,movie absolutely fantastic acting superb plot engaging,1,Positive
+I loved every minute of this film. Great cinematography and wonderful characters.,loved every minute film great cinematography wonderful characters,1,Positive
+Outstanding performance by the lead actors. Highly recommend this movie!,outstanding performance lead actors highly recommend movie,1,Positive
+Brilliant storytelling with excellent direction. One of the best films this year.,brilliant storytelling excellent direction one best films year,1,Positive
+Amazing movie with incredible special effects and a compelling storyline.,amazing movie incredible special effects compelling storyline,1,Positive
+The film exceeded my expectations. Great acting and beautiful cinematography.,film exceeded expectations great acting beautiful cinematography,1,Positive
+Wonderful movie with excellent character development and engaging plot.,wonderful movie excellent character development engaging plot,1,Positive
+"This is a masterpiece! Perfect blend of drama, action, and emotion.",masterpiece perfect blend drama action emotion,1,Positive
+Loved the movie! Great performances and an interesting story.,loved movie great performances interesting story,1,Positive
+Excellent film with outstanding direction and brilliant acting.,excellent film outstanding direction brilliant acting,1,Positive
+The movie was really good. I enjoyed the story and characters.,movie really good enjoyed story characters,1,Positive
+Great film with amazing visuals and strong performances.,great film amazing visuals strong performances,1,Positive
+This movie is fantastic! Well-written script and excellent execution.,movie fantastic wellwritten script excellent execution,1,Positive
+I really enjoyed this film. Good acting and an engaging storyline.,really enjoyed film good acting engaging storyline,1,Positive
+Outstanding movie with great direction and superb acting.,outstanding movie great direction superb acting,1,Positive
+The film was excellent. Loved the plot and character development.,film excellent loved plot character development,1,Positive
+Amazing cinematography and brilliant performances throughout.,amazing cinematography brilliant performances throughout,1,Positive
+This is a great movie with wonderful storytelling and acting.,great movie wonderful storytelling acting,1,Positive
+Loved the film! Excellent direction and compelling characters.,loved film excellent direction compelling characters,1,Positive
+The movie was fantastic with great acting and an interesting plot.,movie fantastic great acting interesting plot,1,Positive
+This movie was terrible. Poor acting and a boring storyline.,movie terrible poor acting boring storyline,0,Negative
+I hated this film. Complete waste of time with awful direction.,hated film complete waste time awful direction,0,Negative
+The movie was disappointing. Bad acting and a confusing plot.,movie disappointing bad acting confusing plot,0,Negative
+Horrible film with terrible performances and poor script writing.,horrible film terrible performances poor script writing,0,Negative
+This is one of the worst movies I have ever seen. Completely awful.,one worst movies ever seen completely awful,0,Negative
+The film was boring and predictable. I regret watching it.,film boring predictable regret watching,0,Negative
+Terrible movie with bad direction and weak character development.,terrible movie bad direction weak character development,0,Negative
+I didn't like this film at all. Poor storyline and bad acting.,didnt like film poor storyline bad acting,0,Negative
+The movie was awful. Terrible script and horrible performances.,movie awful terrible script horrible performances,0,Negative
+This film was a disaster. Bad acting and confusing plot.,film disaster bad acting confusing plot,0,Negative
+I found the movie boring and uninteresting. Poor execution.,found movie boring uninteresting poor execution,0,Negative
+The film was disappointing with terrible acting and weak story.,film disappointing terrible acting weak story,0,Negative
+Horrible movie with awful direction and poor character development.,horrible movie awful direction poor character development,0,Negative
+This was a terrible film. Bad acting and boring storyline.,terrible film bad acting boring storyline,0,Negative
+The movie was awful with poor performances and weak script.,movie awful poor performances weak script,0,Negative
+I hated this film. Terrible direction and confusing plot.,hated film terrible direction confusing plot,0,Negative
+The movie was boring and poorly made. Complete waste of time.,movie boring poorly made complete waste time,0,Negative
+Awful film with bad acting and terrible storyline.,awful film bad acting terrible storyline,0,Negative
+This movie was disappointing with poor direction and weak performances.,movie disappointing poor direction weak performances,0,Negative
+Horrible film with terrible acting and boring plot.,horrible film terrible acting boring plot,0,Negative
+The movie was okay but nothing special. Average acting and plot.,movie okay nothing special average acting plot,0,Negative
+It was an alright film though not without its problems.,alright film though without problems,0,Negative
+The movie had some good moments but overall was mediocre.,movie good moments overall mediocre,0,Negative
+Decent film but could have been better. Average performances.,decent film could better average performances,0,Negative
+The movie was fine but not memorable. Okay acting and story.,movie fine memorable okay acting story,0,Negative
+It was watchable but not great. Some good scenes but overall average.,watchable great good scenes overall average,1,Positive
+The film had potential but didn't quite deliver. Decent but not outstanding.,film potential didnt quite deliver decent outstanding,1,Positive
+Good movie with some flaws. Overall enjoyable despite minor issues.,good movie flaws overall enjoyable despite minor issues,1,Positive
+The film was pretty good though not perfect. Worth watching.,film pretty good though perfect worth watching,1,Positive
+Nice movie with decent performances. Could have been better but still good.,nice movie decent performances could better still good,1,Positive
+This movie is absolutely fantastic! The acting is superb and the plot is engaging.,movie absolutely fantastic acting superb plot engaging,1,Positive
+I loved every minute of this film. Great cinematography and wonderful characters.,loved every minute film great cinematography wonderful characters,1,Positive
+Outstanding performance by the lead actors. Highly recommend this movie!,outstanding performance lead actors highly recommend movie,1,Positive
+Brilliant storytelling with excellent direction. One of the best films this year.,brilliant storytelling excellent direction one best films year,1,Positive
+Amazing movie with incredible special effects and a compelling storyline.,amazing movie incredible special effects compelling storyline,1,Positive
+The film exceeded my expectations. Great acting and beautiful cinematography.,film exceeded expectations great acting beautiful cinematography,1,Positive
+Wonderful movie with excellent character development and engaging plot.,wonderful movie excellent character development engaging plot,1,Positive
+"This is a masterpiece! Perfect blend of drama, action, and emotion.",masterpiece perfect blend drama action emotion,1,Positive
+Loved the movie! Great performances and an interesting story.,loved movie great performances interesting story,1,Positive
+Excellent film with outstanding direction and brilliant acting.,excellent film outstanding direction brilliant acting,1,Positive
+The movie was really good. I enjoyed the story and characters.,movie really good enjoyed story characters,1,Positive
+Great film with amazing visuals and strong performances.,great film amazing visuals strong performances,1,Positive
+This movie is fantastic! Well-written script and excellent execution.,movie fantastic wellwritten script excellent execution,1,Positive
+I really enjoyed this film. Good acting and an engaging storyline.,really enjoyed film good acting engaging storyline,1,Positive
+Outstanding movie with great direction and superb acting.,outstanding movie great direction superb acting,1,Positive
+The film was excellent. Loved the plot and character development.,film excellent loved plot character development,1,Positive
+Amazing cinematography and brilliant performances throughout.,amazing cinematography brilliant performances throughout,1,Positive
+This is a great movie with wonderful storytelling and acting.,great movie wonderful storytelling acting,1,Positive
+Loved the film! Excellent direction and compelling characters.,loved film excellent direction compelling characters,1,Positive
+The movie was fantastic with great acting and an interesting plot.,movie fantastic great acting interesting plot,1,Positive
+This movie was terrible. Poor acting and a boring storyline.,movie terrible poor acting boring storyline,0,Negative
+I hated this film. Complete waste of time with awful direction.,hated film complete waste time awful direction,0,Negative
+The movie was disappointing. Bad acting and a confusing plot.,movie disappointing bad acting confusing plot,0,Negative
+Horrible film with terrible performances and poor script writing.,horrible film terrible performances poor script writing,0,Negative
+This is one of the worst movies I have ever seen. Completely awful.,one worst movies ever seen completely awful,0,Negative
+The film was boring and predictable. I regret watching it.,film boring predictable regret watching,0,Negative
+Terrible movie with bad direction and weak character development.,terrible movie bad direction weak character development,0,Negative
+I didn't like this film at all. Poor storyline and bad acting.,didnt like film poor storyline bad acting,0,Negative
+The movie was awful. Terrible script and horrible performances.,movie awful terrible script horrible performances,0,Negative
+This film was a disaster. Bad acting and confusing plot.,film disaster bad acting confusing plot,0,Negative
+I found the movie boring and uninteresting. Poor execution.,found movie boring uninteresting poor execution,0,Negative
+The film was disappointing with terrible acting and weak story.,film disappointing terrible acting weak story,0,Negative
+Horrible movie with awful direction and poor character development.,horrible movie awful direction poor character development,0,Negative
+This was a terrible film. Bad acting and boring storyline.,terrible film bad acting boring storyline,0,Negative
+The movie was awful with poor performances and weak script.,movie awful poor performances weak script,0,Negative
+I hated this film. Terrible direction and confusing plot.,hated film terrible direction confusing plot,0,Negative
+The movie was boring and poorly made. Complete waste of time.,movie boring poorly made complete waste time,0,Negative
+Awful film with bad acting and terrible storyline.,awful film bad acting terrible storyline,0,Negative
+This movie was disappointing with poor direction and weak performances.,movie disappointing poor direction weak performances,0,Negative
+Horrible film with terrible acting and boring plot.,horrible film terrible acting boring plot,0,Negative
+The movie was okay but nothing special. Average acting and plot.,movie okay nothing special average acting plot,0,Negative
+It was an alright film though not without its problems.,alright film though without problems,0,Negative
+The movie had some good moments but overall was mediocre.,movie good moments overall mediocre,0,Negative
+Decent film but could have been better. Average performances.,decent film could better average performances,0,Negative
+The movie was fine but not memorable. Okay acting and story.,movie fine memorable okay acting story,0,Negative
+It was watchable but not great. Some good scenes but overall average.,watchable great good scenes overall average,1,Positive
+The film had potential but didn't quite deliver. Decent but not outstanding.,film potential didnt quite deliver decent outstanding,1,Positive
+Good movie with some flaws. Overall enjoyable despite minor issues.,good movie flaws overall enjoyable despite minor issues,1,Positive
+The film was pretty good though not perfect. Worth watching.,film pretty good though perfect worth watching,1,Positive
+Nice movie with decent performances. Could have been better but still good.,nice movie decent performances could better still good,1,Positive
+This movie is absolutely fantastic! The acting is superb and the plot is engaging.,movie absolutely fantastic acting superb plot engaging,1,Positive
+I loved every minute of this film. Great cinematography and wonderful characters.,loved every minute film great cinematography wonderful characters,1,Positive
+Outstanding performance by the lead actors. Highly recommend this movie!,outstanding performance lead actors highly recommend movie,1,Positive
+Brilliant storytelling with excellent direction. One of the best films this year.,brilliant storytelling excellent direction one best films year,1,Positive
+Amazing movie with incredible special effects and a compelling storyline.,amazing movie incredible special effects compelling storyline,1,Positive
+The film exceeded my expectations. Great acting and beautiful cinematography.,film exceeded expectations great acting beautiful cinematography,1,Positive
+Wonderful movie with excellent character development and engaging plot.,wonderful movie excellent character development engaging plot,1,Positive
+"This is a masterpiece! Perfect blend of drama, action, and emotion.",masterpiece perfect blend drama action emotion,1,Positive
+Loved the movie! Great performances and an interesting story.,loved movie great performances interesting story,1,Positive
+Excellent film with outstanding direction and brilliant acting.,excellent film outstanding direction brilliant acting,1,Positive
+The movie was really good. I enjoyed the story and characters.,movie really good enjoyed story characters,1,Positive
+Great film with amazing visuals and strong performances.,great film amazing visuals strong performances,1,Positive
+This movie is fantastic! Well-written script and excellent execution.,movie fantastic wellwritten script excellent execution,1,Positive
+I really enjoyed this film. Good acting and an engaging storyline.,really enjoyed film good acting engaging storyline,1,Positive
+Outstanding movie with great direction and superb acting.,outstanding movie great direction superb acting,1,Positive
+The film was excellent. Loved the plot and character development.,film excellent loved plot character development,1,Positive
+Amazing cinematography and brilliant performances throughout.,amazing cinematography brilliant performances throughout,1,Positive
+This is a great movie with wonderful storytelling and acting.,great movie wonderful storytelling acting,1,Positive
+Loved the film! Excellent direction and compelling characters.,loved film excellent direction compelling characters,1,Positive
+The movie was fantastic with great acting and an interesting plot.,movie fantastic great acting interesting plot,1,Positive
+This movie was terrible. Poor acting and a boring storyline.,movie terrible poor acting boring storyline,0,Negative
+I hated this film. Complete waste of time with awful direction.,hated film complete waste time awful direction,0,Negative
+The movie was disappointing. Bad acting and a confusing plot.,movie disappointing bad acting confusing plot,0,Negative
+Horrible film with terrible performances and poor script writing.,horrible film terrible performances poor script writing,0,Negative
+This is one of the worst movies I have ever seen. Completely awful.,one worst movies ever seen completely awful,0,Negative
+The film was boring and predictable. I regret watching it.,film boring predictable regret watching,0,Negative
+Terrible movie with bad direction and weak character development.,terrible movie bad direction weak character development,0,Negative
+I didn't like this film at all. Poor storyline and bad acting.,didnt like film poor storyline bad acting,0,Negative
+The movie was awful. Terrible script and horrible performances.,movie awful terrible script horrible performances,0,Negative
+This film was a disaster. Bad acting and confusing plot.,film disaster bad acting confusing plot,0,Negative
+I found the movie boring and uninteresting. Poor execution.,found movie boring uninteresting poor execution,0,Negative
+The film was disappointing with terrible acting and weak story.,film disappointing terrible acting weak story,0,Negative
+Horrible movie with awful direction and poor character development.,horrible movie awful direction poor character development,0,Negative
+This was a terrible film. Bad acting and boring storyline.,terrible film bad acting boring storyline,0,Negative
+The movie was awful with poor performances and weak script.,movie awful poor performances weak script,0,Negative
+I hated this film. Terrible direction and confusing plot.,hated film terrible direction confusing plot,0,Negative
+The movie was boring and poorly made. Complete waste of time.,movie boring poorly made complete waste time,0,Negative
+Awful film with bad acting and terrible storyline.,awful film bad acting terrible storyline,0,Negative
+This movie was disappointing with poor direction and weak performances.,movie disappointing poor direction weak performances,0,Negative
+Horrible film with terrible acting and boring plot.,horrible film terrible acting boring plot,0,Negative
+The movie was okay but nothing special. Average acting and plot.,movie okay nothing special average acting plot,0,Negative
+It was an alright film though not without its problems.,alright film though without problems,0,Negative
+The movie had some good moments but overall was mediocre.,movie good moments overall mediocre,0,Negative
+Decent film but could have been better. Average performances.,decent film could better average performances,0,Negative
+The movie was fine but not memorable. Okay acting and story.,movie fine memorable okay acting story,0,Negative
+It was watchable but not great. Some good scenes but overall average.,watchable great good scenes overall average,1,Positive
+The film had potential but didn't quite deliver. Decent but not outstanding.,film potential didnt quite deliver decent outstanding,1,Positive
+Good movie with some flaws. Overall enjoyable despite minor issues.,good movie flaws overall enjoyable despite minor issues,1,Positive
+The film was pretty good though not perfect. Worth watching.,film pretty good though perfect worth watching,1,Positive
+Nice movie with decent performances. Could have been better but still good.,nice movie decent performances could better still good,1,Positive
+This movie is absolutely fantastic! The acting is superb and the plot is engaging.,movie absolutely fantastic acting superb plot engaging,1,Positive
+I loved every minute of this film. Great cinematography and wonderful characters.,loved every minute film great cinematography wonderful characters,1,Positive
+Outstanding performance by the lead actors. Highly recommend this movie!,outstanding performance lead actors highly recommend movie,1,Positive
+Brilliant storytelling with excellent direction. One of the best films this year.,brilliant storytelling excellent direction one best films year,1,Positive
+Amazing movie with incredible special effects and a compelling storyline.,amazing movie incredible special effects compelling storyline,1,Positive
+The film exceeded my expectations. Great acting and beautiful cinematography.,film exceeded expectations great acting beautiful cinematography,1,Positive
+Wonderful movie with excellent character development and engaging plot.,wonderful movie excellent character development engaging plot,1,Positive
+"This is a masterpiece! Perfect blend of drama, action, and emotion.",masterpiece perfect blend drama action emotion,1,Positive
+Loved the movie! Great performances and an interesting story.,loved movie great performances interesting story,1,Positive
+Excellent film with outstanding direction and brilliant acting.,excellent film outstanding direction brilliant acting,1,Positive
+The movie was really good. I enjoyed the story and characters.,movie really good enjoyed story characters,1,Positive
+Great film with amazing visuals and strong performances.,great film amazing visuals strong performances,1,Positive
+This movie is fantastic! Well-written script and excellent execution.,movie fantastic wellwritten script excellent execution,1,Positive
+I really enjoyed this film. Good acting and an engaging storyline.,really enjoyed film good acting engaging storyline,1,Positive
+Outstanding movie with great direction and superb acting.,outstanding movie great direction superb acting,1,Positive
+The film was excellent. Loved the plot and character development.,film excellent loved plot character development,1,Positive
+Amazing cinematography and brilliant performances throughout.,amazing cinematography brilliant performances throughout,1,Positive
+This is a great movie with wonderful storytelling and acting.,great movie wonderful storytelling acting,1,Positive
+Loved the film! Excellent direction and compelling characters.,loved film excellent direction compelling characters,1,Positive
+The movie was fantastic with great acting and an interesting plot.,movie fantastic great acting interesting plot,1,Positive
+This movie was terrible. Poor acting and a boring storyline.,movie terrible poor acting boring storyline,0,Negative
+I hated this film. Complete waste of time with awful direction.,hated film complete waste time awful direction,0,Negative
+The movie was disappointing. Bad acting and a confusing plot.,movie disappointing bad acting confusing plot,0,Negative
+Horrible film with terrible performances and poor script writing.,horrible film terrible performances poor script writing,0,Negative
+This is one of the worst movies I have ever seen. Completely awful.,one worst movies ever seen completely awful,0,Negative
+The film was boring and predictable. I regret watching it.,film boring predictable regret watching,0,Negative
+Terrible movie with bad direction and weak character development.,terrible movie bad direction weak character development,0,Negative
+I didn't like this film at all. Poor storyline and bad acting.,didnt like film poor storyline bad acting,0,Negative
+The movie was awful. Terrible script and horrible performances.,movie awful terrible script horrible performances,0,Negative
+This film was a disaster. Bad acting and confusing plot.,film disaster bad acting confusing plot,0,Negative
+I found the movie boring and uninteresting. Poor execution.,found movie boring uninteresting poor execution,0,Negative
+The film was disappointing with terrible acting and weak story.,film disappointing terrible acting weak story,0,Negative
+Horrible movie with awful direction and poor character development.,horrible movie awful direction poor character development,0,Negative
+This was a terrible film. Bad acting and boring storyline.,terrible film bad acting boring storyline,0,Negative
+The movie was awful with poor performances and weak script.,movie awful poor performances weak script,0,Negative
+I hated this film. Terrible direction and confusing plot.,hated film terrible direction confusing plot,0,Negative
+The movie was boring and poorly made. Complete waste of time.,movie boring poorly made complete waste time,0,Negative
+Awful film with bad acting and terrible storyline.,awful film bad acting terrible storyline,0,Negative
+This movie was disappointing with poor direction and weak performances.,movie disappointing poor direction weak performances,0,Negative
+Horrible film with terrible acting and boring plot.,horrible film terrible acting boring plot,0,Negative
+The movie was okay but nothing special. Average acting and plot.,movie okay nothing special average acting plot,0,Negative
+It was an alright film though not without its problems.,alright film though without problems,0,Negative
+The movie had some good moments but overall was mediocre.,movie good moments overall mediocre,0,Negative
+Decent film but could have been better. Average performances.,decent film could better average performances,0,Negative
+The movie was fine but not memorable. Okay acting and story.,movie fine memorable okay acting story,0,Negative
+It was watchable but not great. Some good scenes but overall average.,watchable great good scenes overall average,1,Positive
+The film had potential but didn't quite deliver. Decent but not outstanding.,film potential didnt quite deliver decent outstanding,1,Positive
+Good movie with some flaws. Overall enjoyable despite minor issues.,good movie flaws overall enjoyable despite minor issues,1,Positive
+The film was pretty good though not perfect. Worth watching.,film pretty good though perfect worth watching,1,Positive
+Nice movie with decent performances. Could have been better but still good.,nice movie decent performances could better still good,1,Positive
+This movie is absolutely fantastic! The acting is superb and the plot is engaging.,movie absolutely fantastic acting superb plot engaging,1,Positive
+I loved every minute of this film. Great cinematography and wonderful characters.,loved every minute film great cinematography wonderful characters,1,Positive
+Outstanding performance by the lead actors. Highly recommend this movie!,outstanding performance lead actors highly recommend movie,1,Positive
+Brilliant storytelling with excellent direction. One of the best films this year.,brilliant storytelling excellent direction one best films year,1,Positive
+Amazing movie with incredible special effects and a compelling storyline.,amazing movie incredible special effects compelling storyline,1,Positive
+The film exceeded my expectations. Great acting and beautiful cinematography.,film exceeded expectations great acting beautiful cinematography,1,Positive
+Wonderful movie with excellent character development and engaging plot.,wonderful movie excellent character development engaging plot,1,Positive
+"This is a masterpiece! Perfect blend of drama, action, and emotion.",masterpiece perfect blend drama action emotion,1,Positive
+Loved the movie! Great performances and an interesting story.,loved movie great performances interesting story,1,Positive
+Excellent film with outstanding direction and brilliant acting.,excellent film outstanding direction brilliant acting,1,Positive
+The movie was really good. I enjoyed the story and characters.,movie really good enjoyed story characters,1,Positive
+Great film with amazing visuals and strong performances.,great film amazing visuals strong performances,1,Positive
+This movie is fantastic! Well-written script and excellent execution.,movie fantastic wellwritten script excellent execution,1,Positive
+I really enjoyed this film. Good acting and an engaging storyline.,really enjoyed film good acting engaging storyline,1,Positive
+Outstanding movie with great direction and superb acting.,outstanding movie great direction superb acting,1,Positive
+The film was excellent. Loved the plot and character development.,film excellent loved plot character development,1,Positive
+Amazing cinematography and brilliant performances throughout.,amazing cinematography brilliant performances throughout,1,Positive
+This is a great movie with wonderful storytelling and acting.,great movie wonderful storytelling acting,1,Positive
+Loved the film! Excellent direction and compelling characters.,loved film excellent direction compelling characters,1,Positive
+The movie was fantastic with great acting and an interesting plot.,movie fantastic great acting interesting plot,1,Positive
+This movie was terrible. Poor acting and a boring storyline.,movie terrible poor acting boring storyline,0,Negative
+I hated this film. Complete waste of time with awful direction.,hated film complete waste time awful direction,0,Negative
+The movie was disappointing. Bad acting and a confusing plot.,movie disappointing bad acting confusing plot,0,Negative
+Horrible film with terrible performances and poor script writing.,horrible film terrible performances poor script writing,0,Negative
+This is one of the worst movies I have ever seen. Completely awful.,one worst movies ever seen completely awful,0,Negative
+The film was boring and predictable. I regret watching it.,film boring predictable regret watching,0,Negative
+Terrible movie with bad direction and weak character development.,terrible movie bad direction weak character development,0,Negative
+I didn't like this film at all. Poor storyline and bad acting.,didnt like film poor storyline bad acting,0,Negative
+The movie was awful. Terrible script and horrible performances.,movie awful terrible script horrible performances,0,Negative
+This film was a disaster. Bad acting and confusing plot.,film disaster bad acting confusing plot,0,Negative
+I found the movie boring and uninteresting. Poor execution.,found movie boring uninteresting poor execution,0,Negative
+The film was disappointing with terrible acting and weak story.,film disappointing terrible acting weak story,0,Negative
+Horrible movie with awful direction and poor character development.,horrible movie awful direction poor character development,0,Negative
+This was a terrible film. Bad acting and boring storyline.,terrible film bad acting boring storyline,0,Negative
+The movie was awful with poor performances and weak script.,movie awful poor performances weak script,0,Negative
+I hated this film. Terrible direction and confusing plot.,hated film terrible direction confusing plot,0,Negative
+The movie was boring and poorly made. Complete waste of time.,movie boring poorly made complete waste time,0,Negative
+Awful film with bad acting and terrible storyline.,awful film bad acting terrible storyline,0,Negative
+This movie was disappointing with poor direction and weak performances.,movie disappointing poor direction weak performances,0,Negative
+Horrible film with terrible acting and boring plot.,horrible film terrible acting boring plot,0,Negative
+The movie was okay but nothing special. Average acting and plot.,movie okay nothing special average acting plot,0,Negative
+It was an alright film though not without its problems.,alright film though without problems,0,Negative
+The movie had some good moments but overall was mediocre.,movie good moments overall mediocre,0,Negative
+Decent film but could have been better. Average performances.,decent film could better average performances,0,Negative
+The movie was fine but not memorable. Okay acting and story.,movie fine memorable okay acting story,0,Negative
+It was watchable but not great. Some good scenes but overall average.,watchable great good scenes overall average,1,Positive
+The film had potential but didn't quite deliver. Decent but not outstanding.,film potential didnt quite deliver decent outstanding,1,Positive
+Good movie with some flaws. Overall enjoyable despite minor issues.,good movie flaws overall enjoyable despite minor issues,1,Positive
+The film was pretty good though not perfect. Worth watching.,film pretty good though perfect worth watching,1,Positive
+Nice movie with decent performances. Could have been better but still good.,nice movie decent performances could better still good,1,Positive
